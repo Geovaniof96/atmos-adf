@@ -11,6 +11,12 @@
 						"dependencyConditions": [
 							"Succeeded"
 						]
+					},
+					{
+						"activity": "var_current_date",
+						"dependencyConditions": [
+							"Succeeded"
+						]
 					}
 				],
 				"policy": {
@@ -53,7 +59,7 @@
 								"type": "Expression"
 							},
 							"date": {
-								"value": "@pipeline().parameters.date",
+								"value": "@variables('current_date')",
 								"type": "Expression"
 							},
 							"apiKey": {
@@ -73,7 +79,7 @@
 								"type": "Expression"
 							},
 							"date": {
-								"value": "@pipeline().parameters.date",
+								"value": "@variables('current_date')",
 								"type": "Expression"
 							},
 							"file_name": {
@@ -104,14 +110,33 @@
 						"resource": "https://vault.azure.net/"
 					}
 				}
+			},
+			{
+				"name": "var_current_date",
+				"type": "SetVariable",
+				"dependsOn": [],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"variableName": "current_date",
+					"value": {
+						"value": "@utcNow('yyyy-MM-dd')",
+						"type": "Expression"
+					}
+				}
 			}
 		],
 		"parameters": {
 			"city": {
 				"type": "string"
-			},
-			"date": {
-				"type": "string"
+			}
+		},
+		"variables": {
+			"current_date": {
+				"type": "String"
 			}
 		},
 		"folder": {
