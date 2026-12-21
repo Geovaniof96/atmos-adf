@@ -24,8 +24,8 @@
 				}
 			},
 			{
-				"name": "set_list_ano",
-				"type": "AppendVariable",
+				"name": "year_list",
+				"type": "SetVariable",
 				"dependsOn": [
 					{
 						"activity": "web_get_apikey",
@@ -34,13 +34,18 @@
 						]
 					}
 				],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
 				"userProperties": [],
 				"typeProperties": {
 					"variableName": "year_list",
-					"value": {
-						"value": "@range(\n    pipeline().parameters.startYear,\n    add(\n        sub(\n            pipeline().parameters.endYear, \n            pipeline().parameters.startYear),\n    1\n    )\n    )",
-						"type": "Expression"
-					}
+					"value": [
+						"@range(\n    pipeline().parameters.startYear",
+						"\n    add(\n        sub(\n            pipeline().parameters.endYear",
+						" \n            pipeline().parameters.startYear),\n    1\n    )\n    )"
+					]
 				}
 			}
 		],
