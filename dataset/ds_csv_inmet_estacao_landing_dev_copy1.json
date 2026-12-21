@@ -6,9 +6,6 @@
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
-			"ano": {
-				"type": "string"
-			},
 			"file_name": {
 				"type": "string"
 			},

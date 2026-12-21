@@ -209,18 +209,8 @@
 				],
 				"outputs": [
 					{
-						"referenceName": "ds_csv_inmet_microdados_landing_dev",
-						"type": "DatasetReference",
-						"parameters": {
-							"file_name": {
-								"value": "@toLower(concat('atmos_',pipeline().parameters.id_estacao,'_',formatDateTime(utcNow(),'yyyyMMddHHmmss'),'.json'))",
-								"type": "Expression"
-							},
-							"id_estacao": {
-								"value": "@pipeline().parameters.id_estacao",
-								"type": "Expression"
-							}
-						}
+						"referenceName": "ds_csv_inmet_estacao_landing_dev_copy1",
+						"type": "DatasetReference"
 					}
 				]
 			}
