@@ -24,7 +24,7 @@
 				}
 			},
 			{
-				"name": "year_list",
+				"name": "set_range_year",
 				"type": "SetVariable",
 				"dependsOn": [
 					{
