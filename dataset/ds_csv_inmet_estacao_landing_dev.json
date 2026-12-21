@@ -1,5 +1,5 @@
 {
-	"name": "ds_csv_inmet_estacao_landing_dev_copy1",
+	"name": "ds_csv_inmet_estacao_landing_dev",
 	"properties": {
 		"linkedServiceName": {
 			"referenceName": "ls_adsq2_atmos_dev",

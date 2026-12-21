@@ -213,7 +213,7 @@
 				],
 				"outputs": [
 					{
-						"referenceName": "ds_csv_inmet_estacao_landing_dev_copy1",
+						"referenceName": "ds_csv_inmet_estacao_landing_dev",
 						"type": "DatasetReference",
 						"parameters": {
 							"file_name": {
